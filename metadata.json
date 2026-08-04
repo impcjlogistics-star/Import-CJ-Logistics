@@ -1,0 +1,6 @@
+{
+  "name": "Shipment Tracking & Monitoring System",
+  "description": "Aplikasi input data dan dasbor monitoring shipment logistik (FCL, LCL, AIR), status pabean, dokumen DO/SPPB/EOR, serta analitik aging billing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
